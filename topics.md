@@ -1209,6 +1209,7 @@
 
 ## code-quality 
 
+- [Apakottur/unref](https://github.com/Apakottur/unref) - An extremely fast Python dead code finder, written in Rust.
 - [djinn-soul/CytoScnPy](https://github.com/djinn-soul/CytoScnPy) - Fast Python static analysis powered by Rust. Detects dead code, security issues (including taint analysis), and code quality metrics like complexity, Halstead, maintainability, and nesting depth.
 - [openqodex/openqodex](https://github.com/openqodex/openqodex) - Open source AI code review for coding agents. A separate reviewer checks every change your agent writes before you push, in Claude Code, Codex, Cursor and Cline. No account or key of its own.
 - [kucherenko/basta](https://github.com/kucherenko/basta) - Dead code detector for JavaScript, TypeScript and Python — finds unused files, exports, declarations and imports. Rust engine, self-contained binary.
@@ -3494,6 +3495,7 @@
 
 ## python 
 
+- [Apakottur/unref](https://github.com/Apakottur/unref) - An extremely fast Python dead code finder, written in Rust.
 - [koxudaxi/heki](https://github.com/koxudaxi/heki) - A Python static checker for side effects, mutations, and the architecture rules you declare, across calls. Written in Rust.
 - [python-semver/python-semver](https://github.com/python-semver/python-semver) - Python package to work with Semantic Versioning (https://semver.org/)
 - [djinn-soul/CytoScnPy](https://github.com/djinn-soul/CytoScnPy) - Fast Python static analysis powered by Rust. Detects dead code, security issues (including taint analysis), and code quality metrics like complexity, Halstead, maintainability, and nesting depth.
