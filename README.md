@@ -1302,6 +1302,7 @@
 
 ## Rust 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - Forge: a Rust-only codegen backend (LLVM replacement) written in Rust, aarch64-apple-darwin first
 - [verus-lang/verus](https://github.com/verus-lang/verus) - Verified Rust for low-level systems code
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [Apakottur/unref](https://github.com/Apakottur/unref) - An extremely fast Python dead code finder, written in Rust.
@@ -1586,7 +1587,7 @@
 - [coldteadotai/pr-lens](https://github.com/coldteadotai/pr-lens) - The fastest way to understand code
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 - [openqodex/openqodex](https://github.com/openqodex/openqodex) - Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews pull requests in your own CI with the GitHub Action. Self-ho
-- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
 - [antfu/pulls.review](https://github.com/antfu/pulls.review) - A better way for review GitHub Pull Requests
 - [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) - Your always-on AI coworkers that move between text, calls, and Slack.
 - [composio-community/open-dot](https://github.com/composio-community/open-dot) - Open-source personal AI agents that work on their own, on their own computers. Mac app, OpenAI + Composio.
