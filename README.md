@@ -538,6 +538,7 @@
 
 ## Python 
 
+- [weightspacelabs/theta](https://github.com/weightspacelabs/theta) - Theta - a foundation model of neural networks
 - [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
 - [ravsau/gha-cost](https://github.com/ravsau/gha-cost) - Agent skill that cuts a GitHub Actions bill: measure billed minutes the way GitHub counts them, then fix in order
 - [google/skills](https://github.com/google/skills) - Agent Skills for Google products and technologies
@@ -1301,6 +1302,7 @@
 
 ## Rust 
 
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
 - [0xtlt/forge](https://github.com/0xtlt/forge) - Forge: a Rust-only codegen backend (LLVM replacement) written in Rust, aarch64-apple-darwin first
 - [verus-lang/verus](https://github.com/verus-lang/verus) - Verified Rust for low-level systems code
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
