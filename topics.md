@@ -1238,6 +1238,7 @@
 
 ## code-review 
 
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) - Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
 - [voidmatcha/e2e-skills](https://github.com/voidmatcha/e2e-skills) - Find the Playwright and Cypress tests that pass while your app is broken. Agent skills, free scanner, GitHub Action.
@@ -1486,6 +1487,7 @@
 
 ## developer-tools 
 
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
@@ -2782,6 +2784,7 @@
 
 ## others 
 
+- [weightspacelabs/theta](https://github.com/weightspacelabs/theta) - Theta - a foundation model of neural networks
 - [0xtlt/forge](https://github.com/0xtlt/forge) - Forge: a Rust-only codegen backend (LLVM replacement) written in Rust, aarch64-apple-darwin first
 - [charmbracelet/turtle](https://github.com/charmbracelet/turtle) - 🐢 The Charm™ Shell Toolkit
 - [verus-lang/verus](https://github.com/verus-lang/verus) - Verified Rust for low-level systems code
