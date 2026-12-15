@@ -3299,7 +3299,7 @@
 - [gvanrossum/patma](https://github.com/gvanrossum/patma) - Pattern Matching
 - [realpython/python-basics-exercises](https://github.com/realpython/python-basics-exercises) - Python Basics: A Practical Introduction to Python 3
 - [realpython/materials](https://github.com/realpython/materials) - Bonus materials, exercises, and example projects for our Python tutorials
-- [openai/codex](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
 - [Ky-Ling/CLRS-Python-Implementation](https://github.com/Ky-Ling/CLRS-Python-Implementation) - Official Python code implementation of CLRS-4th-Edition
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) - 
 - [huggingface/open-r1](https://github.com/huggingface/open-r1) - Fully open reproduction of DeepSeek-R1
