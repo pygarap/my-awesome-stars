@@ -764,8 +764,8 @@
 - [requests-cache/aiohttp-client-cache](https://github.com/requests-cache/aiohttp-client-cache) - An async persistent cache for aiohttp requests
 - [hynek/environ-config](https://github.com/hynek/environ-config) - Python Application Configuration With Environment Variables
 - [hynek/hatch-fancy-pypi-readme](https://github.com/hynek/hatch-fancy-pypi-readme) - Fancy PyPI READMEs with Hatch
-- [BeanieODM/beanie](https://github.com/BeanieODM/beanie) - Asynchronous Python ODM for MongoDB
-- [BeanieODM/bunnet](https://github.com/BeanieODM/bunnet) - Synchronous Python ODM for MongoDB
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Asynchronous Python ODM for MongoDB
+- [BeaniePlatform/bunnet](https://github.com/BeaniePlatform/bunnet) - Synchronous Python ODM for MongoDB
 - [fastapi/sqlmodel](https://github.com/fastapi/sqlmodel) - SQL databases in Python, designed for simplicity, compatibility, and robustness.
 - [asottile/all-repos](https://github.com/asottile/all-repos) - Clone all your repositories and apply sweeping changes.
 - [pydantic/pytest-examples](https://github.com/pydantic/pytest-examples) - Pytest plugin for testing examples in docstrings and markdown files.
