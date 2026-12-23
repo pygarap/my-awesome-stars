@@ -650,6 +650,7 @@
 
 ## analytics 
 
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth
 - [chiphuyen/sniffly](https://github.com/chiphuyen/sniffly) - Claude Code dashboard with usage stats, error analysis, and sharable feature
 
 ## android 
@@ -2505,6 +2506,7 @@
 - [redis/mcp-redis](https://github.com/redis/mcp-redis) - The official Redis MCP Server is a natural language interface designed for agentic applications to manage and search data in Redis efficiently
 - [intellectronica/skillz](https://github.com/intellectronica/skillz) - An MCP server for loading skills (shim for non-claude clients).
 - [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) - MCP Aggregator, Orchestrator, Middleware, Gateway in one docker
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth
 - [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) - A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native
 - [MCP-UI-Org/mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) - UI over MCP. Create next-gen UI experiences with the protocol and SDK!
 - [idosal/git-mcp](https://github.com/idosal/git-mcp) - Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project
@@ -2582,7 +2584,7 @@
 
 - [ramnes/awesome-mongodb](https://github.com/ramnes/awesome-mongodb) - :leaves: A curated list of awesome MongoDB resources, libraries, tools and applications
 - [requests-cache/aiohttp-client-cache](https://github.com/requests-cache/aiohttp-client-cache) - An async persistent cache for aiohttp requests
-- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Asynchronous Python ODM for MongoDB
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth
 - [BeaniePlatform/bunnet](https://github.com/BeaniePlatform/bunnet) - Synchronous Python ODM for MongoDB
 - [art049/odmantic](https://github.com/art049/odmantic) - Sync and Async ODM (Object Document Mapper) for MongoDB based on python type hints
 - [donnemartin/dev-setup](https://github.com/donnemartin/dev-setup) - macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduc
@@ -3629,7 +3631,7 @@
 - [pytauri/pytauri](https://github.com/pytauri/pytauri) - Tauri binding for Python through Pyo3
 - [hynek/environ-config](https://github.com/hynek/environ-config) - Python Application Configuration With Environment Variables
 - [hynek/hatch-fancy-pypi-readme](https://github.com/hynek/hatch-fancy-pypi-readme) - Fancy PyPI READMEs with Hatch
-- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Asynchronous Python ODM for MongoDB
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth
 - [BeaniePlatform/bunnet](https://github.com/BeaniePlatform/bunnet) - Synchronous Python ODM for MongoDB
 - [fastapi/sqlmodel](https://github.com/fastapi/sqlmodel) - SQL databases in Python, designed for simplicity, compatibility, and robustness.
 - [openai/openai-chatkit-advanced-samples](https://github.com/openai/openai-chatkit-advanced-samples) - Starter app to build with OpenAI ChatKit SDK
@@ -4133,6 +4135,7 @@
 - [muhammad-fiaz/logly](https://github.com/muhammad-fiaz/logly) - High-performance Rust-powered logging library for Python.
 - [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt) - Format Python TOML configurations.
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+- [BeaniePlatform/beanie](https://github.com/BeaniePlatform/beanie) - Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth
 - [foyer-rs/foyer](https://github.com/foyer-rs/foyer) - Hybrid in-memory and disk cache in Rust
 - [pydantic/pydantic-core](https://github.com/pydantic/pydantic-core) - Core validation logic for pydantic written in rust
 - [shuttle-hq/shuttle](https://github.com/shuttle-hq/shuttle) - Build & ship backends without writing any infrastructure files.
