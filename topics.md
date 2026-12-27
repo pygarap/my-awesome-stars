@@ -216,6 +216,7 @@
 - [terraform](#terraform)
 - [testing](#testing)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [tui](#tui)
 - [twitter](#twitter)
 - [typescript](#typescript)
@@ -277,7 +278,7 @@
 ## agent-skills 
 
 - [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) - Security review for AI coding agents (Claude Code, Cursor, Codex, Gemini, Copilot). The smallest change that ruins an attacker's day.
-- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
+- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
 - [MiniMax-AI/mcode-stack](https://github.com/MiniMax-AI/mcode-stack) - The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use.
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) - ThinkRail is the agentic IDE that gets better every time you use it
@@ -536,7 +537,7 @@
 
 ## ai-agents 
 
-- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
+- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [michielhdoteth/awesome-ai-agent-tools](https://github.com/michielhdoteth/awesome-ai-agent-tools) - AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ 
@@ -1036,7 +1037,7 @@
 
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin
 - [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) - Security review for AI coding agents (Claude Code, Cursor, Codex, Gemini, Copilot). The smallest change that ruins an attacker's day.
-- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
+- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
@@ -1120,7 +1121,7 @@
 
 ## claude-skills 
 
-- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
+- [phuryn/product-engineering](https://github.com/phuryn/product-engineering) - 39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.
 - [MiniMax-AI/mcode-stack](https://github.com/MiniMax-AI/mcode-stack) - The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) - Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
 - [voidmatcha/e2e-skills](https://github.com/voidmatcha/e2e-skills) - Find the Playwright and Cypress tests that pass while your app is broken. Agent skills, free scanner, GitHub Action.
@@ -4485,6 +4486,10 @@
 
 - [promptslab/Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) - This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc
 - [elevenlabs/elevenlabs-python](https://github.com/elevenlabs/elevenlabs-python) - The official Python SDK for the ElevenLabs API.
+
+## tiktok 
+
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## tui 
 
