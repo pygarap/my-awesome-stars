@@ -359,7 +359,7 @@
 - [githubnext/awesome-continuous-ai](https://github.com/githubnext/awesome-continuous-ai) - An awesome list of Continuous AI Actions and Frameworks
 - [shadcn-ui/lint](https://github.com/shadcn-ui/lint) - An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.
 - [Sumanth077/Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering) - A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.
-- [kody-hq/kody](https://github.com/kody-hq/kody) - Development moved to Kody. Send changes to https://kody.codes/@kody-ops/kody and use Ship. GitHub is for npm and the MCP Registry.
+- [kody-hq/kody](https://github.com/kody-hq/kody) - 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.
 - [feiskyer/codex-settings](https://github.com/feiskyer/codex-settings) - Curated skills, profiles, and config templates that supercharge Codex CLI — multi-model, deep research, image gen & browser automation.
 - [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scan MCP servers for potential threats & security findings.
 - [vstorm-co/awesome-pydantic-ai](https://github.com/vstorm-co/awesome-pydantic-ai) - An opinionated list of awesome Pydantic-AI frameworks, libraries, software and resources.
@@ -922,6 +922,7 @@
 
 ## c 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [cdleon/awesome-terminals](https://github.com/cdleon/awesome-terminals) - Terminal Emulators
 - [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) - If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.
 - [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability
@@ -1140,6 +1141,7 @@
 
 ## cli 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [koxudaxi/heki](https://github.com/koxudaxi/heki) - A Python static checker for side effects, mutations, and the architecture rules you declare, across calls. Written in Rust.
 - [progrmoiz/awesome-product-cli](https://github.com/progrmoiz/awesome-product-cli) - A curated list of command-line interfaces for SaaS products — making every product accessible to AI agents and developers
@@ -1304,7 +1306,8 @@
 
 ## compiler 
 
-- [0xtlt/forge](https://github.com/0xtlt/forge) - Drop-in Rust compiler backend and shared build cache. Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [can1357/pon](https://github.com/can1357/pon) - Python 3.14, compiled to metal — JIT & AoT native compiler and runtime in Rust. Cranelift backend, ruff parser, Green Tea GC, byte-exact differential testing against CPython.
 - [exaloop/codon](https://github.com/exaloop/codon) - A high-performance, zero-overhead, extensible Python compiler with built-in NumPy support
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
@@ -1352,6 +1355,7 @@
 
 ## cpp 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [walkccc/LeetCode](https://github.com/walkccc/LeetCode) - 💡 LeetCode in C++23/Java/Python/MySQL/TypeScript (respect coding conventions)
 - [cdleon/awesome-terminals](https://github.com/cdleon/awesome-terminals) - Terminal Emulators
 - [AkashSingh3031/The-Complete-FAANG-Preparation](https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation) - Dive into this repository, a comprehensive resource covering Data Structures, Algorithms, 450 DSA by Love Babbar, Striver DSA sheet, Apna College DSA Sheet, and FAANG Questions! 🚀 That's not all! We'v
@@ -1881,6 +1885,7 @@
 
 ## go 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
 - [ludo-technologies/polyscan](https://github.com/ludo-technologies/polyscan) - Code quality analyzers for AI agents — dead code, clones, complexity, dependencies.
 - [hougesen/mdsf](https://github.com/hougesen/mdsf) - Format markdown code blocks using your favorite tools
@@ -2490,7 +2495,7 @@
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins.
 - [ChristopherKahler/base](https://github.com/ChristopherKahler/base) - AI builder operating system. Turn Claude Code from a per-session tool into a workspace that remembers, maintains itself, and never goes stale. BASE = Builder's Automated State Engine.
 - [Sumanth077/Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering) - A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.
-- [kody-hq/kody](https://github.com/kody-hq/kody) - Development moved to Kody. Send changes to https://kody.codes/@kody-ops/kody and use Ship. GitHub is for npm and the MCP Registry.
+- [kody-hq/kody](https://github.com/kody-hq/kody) - 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.
 - [kucherenko/jscpd](https://github.com/kucherenko/jscpd) - Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
 - [1jehuang/jcode](https://github.com/1jehuang/jcode) - High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 - [feiskyer/codex-settings](https://github.com/feiskyer/codex-settings) - Curated skills, profiles, and config templates that supercharge Codex CLI — multi-model, deep research, image gen & browser automation.
@@ -2711,6 +2716,7 @@
 
 ## objective-c 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [qvacua/vimr](https://github.com/qvacua/vimr) - VimR — Neovim GUI for macOS in Swift
 - [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [Atelier-Shiori/KaniManabu](https://github.com/Atelier-Shiori/KaniManabu) - An open source WaniKani style SRS Japanese Studying App for macOS
@@ -3519,6 +3525,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [trekhleb/learn-python](https://github.com/trekhleb/learn-python) - 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations.
 - [evhub/coconut](https://github.com/evhub/coconut) - Simple, elegant, Pythonic functional programming.
 
@@ -4082,7 +4089,7 @@
 ## rust 
 
 - [google/anneal](https://github.com/google/anneal) - Formal verification for Rust programs in Lean 4
-- [0xtlt/forge](https://github.com/0xtlt/forge) - Drop-in Rust compiler backend and shared build cache. Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) - Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
 - [SuperCuber/dotter](https://github.com/SuperCuber/dotter) - A dotfile manager and templater written in rust 🦀
@@ -4347,6 +4354,7 @@
 
 ## swift 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [ThiloReintjes/tinybar](https://github.com/ThiloReintjes/tinybar) - A lighter, from-scratch alternative to CodexBar
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit.
@@ -4731,6 +4739,7 @@
 
 ## zig 
 
+- [0xtlt/forge](https://github.com/0xtlt/forge) - One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.
 - [Kludex/zttp](https://github.com/Kludex/zttp) - Sans-IO HTTP parser for Python with a Zig core! :zap:
 - [hougesen/mdsf](https://github.com/hougesen/mdsf) - Format markdown code blocks using your favorite tools
 
