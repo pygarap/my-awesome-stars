@@ -2816,6 +2816,7 @@
 
 ## others 
 
+- [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) - stupid simple persistent memory and skill improvement
 - [sivaprasadreddy/software-architecture-premier](https://github.com/sivaprasadreddy/software-architecture-premier) - Software Architecture Premier Presentation
 - [weightspacelabs/theta](https://github.com/weightspacelabs/theta) - Theta - a foundation model of neural networks
 - [charmbracelet/turtle](https://github.com/charmbracelet/turtle) - 🐢 The Charm™ Shell Toolkit
